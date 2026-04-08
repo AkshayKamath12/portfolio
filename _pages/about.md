@@ -212,7 +212,7 @@ redirect_from:
   <p>As the lead engineer for BYOB Sports, I architected and launched a cross-platform React Native app serving thousands of active users. Owning the platform end-to-end, from the mobile client to backend services, databases, and cloud infrastructure, gave me hands-on experience optimizing performance and scaling reliable, real-world systems.</p>
 
   <div class="home-btns">
-    <a href="/portfolio/" class="home-btn home-btn-primary">View Projects</a>
+    <a href="{{ '/projects/' | relative_url }}" class="home-btn home-btn-primary">View Projects</a>
     <a href="/cv/" class="home-btn home-btn-outline">CV</a>
     <a href="https://github.com/AkshayKamath12" target="_blank" class="home-btn home-btn-outline">GitHub</a>
     <a href="https://linkedin.com/in/akshaykam" target="_blank" class="home-btn home-btn-outline">LinkedIn</a>

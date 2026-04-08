@@ -14,8 +14,8 @@ title_separator          : "-"
 name                     : &name "Akshay Kamath"
 description              : &description "Akshay Kamath's software engineering portfolio"
 url                      : https://AkshayKamath12.github.io
-baseurl                  : "/portfolio"
-repository               : "AkshayKamath12/portfolio"
+baseurl                  : ""
+repository               : "AkshayKamath12/AkshayKamath12.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
