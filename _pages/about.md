@@ -1,56 +1,308 @@
 ---
 permalink: /
-title: "Academic Pages is a ready-to-fork GitHub Pages template for academic personal websites"
+title: "Akshay Kamath"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
+<style>
+.home-intro {
+  margin-bottom: 2rem;
+}
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+.home-intro p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+}
 
-A data-driven personal website
-======
-Like many other Jekyll-based GitHub Pages templates, Academic Pages makes you separate the website's content from its form. The content & metadata of your website are in structured Markdown files, while various other files constitute the theme, specifying how to transform that content & metadata into HTML pages. You keep these various Markdown (.md), YAML (.yml), HTML, and CSS files in a public GitHub repository. Each time you commit and push an update to the repository, the [GitHub pages](https://pages.github.com/) service creates static HTML pages based on these files, which are hosted on GitHub's servers free of charge.
+.home-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
 
-Many of the features of dynamic content management systems (like Wordpress) can be achieved in this fashion, using a fraction of the computational resources and with far less vulnerability to hacking and DDoSing. You can also modify the theme to your heart's content without touching the content of your site. If you get to a point where you've broken something in Jekyll/HTML/CSS beyond repair, your Markdown files describing your talks, publications, etc. are safe. You can rollback the changes or even delete the repository and start over - just be sure to save the Markdown files! You can also write scripts that process the structured data on the site, such as [this one](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb) that analyzes metadata in pages about talks to display [a map of every location you've given a talk](https://academicpages.github.io/talkmap.html).
+.home-btn {
+  display: inline-block;
+  padding: 0.45rem 1.1rem;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
 
-For those users that need more advanced functionality, the template also supports the following popular tools:
-- [MathJax](https://www.mathjax.org/) for mathematical equations
-- [Mermaid](https://mermaid.js.org/) for diagraming
-- [Plotly](https://plotly.com/javascript/) for plotting
+.home-btn:hover { transform: translateY(-1px); }
 
-Getting started
-======
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this template](https://github.com/academicpages/academicpages.github.io) by clicking the "Use this template" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](https://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
+.home-btn-primary {
+  background: #1a1a1a;
+  color: #fff !important;
+  border: 1px solid #1a1a1a;
+}
+.home-btn-primary:hover { background: #333; }
 
-Site-wide configuration
-------
-The main configuration file for the site is in the base directory in [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), which defines the content in the sidebars and other site-wide features. You will need to replace the default variables with ones about yourself and your site's github repository. The configuration file for the top menu is in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). For example, if you don't have a portfolio or blog posts, you can remove those items from that navigation.yml file to remove them from the header. 
+.home-btn-outline {
+  background: #fff;
+  color: #333 !important;
+  border: 1px solid #ddd;
+}
+.home-btn-outline:hover { background: #f5f5f5; }
 
-Create content & metadata
-------
-For site content, there is one Markdown file for each type of content, which are stored in directories like _publications, _talks, _posts, _teaching, or _pages. For example, each talk is a Markdown file in the [_talks directory](https://github.com/academicpages/academicpages.github.io/tree/master/_talks). At the top of each Markdown file is structured data in YAML about the talk, which the theme will parse to do lots of cool stuff. The same structured data about a talk is used to generate the list of talks on the [Talks page](https://academicpages.github.io/talks), each [individual page](https://academicpages.github.io/talks/2012-03-01-talk-1) for specific talks, the talks section for the [CV page](https://academicpages.github.io/cv), and the [map of places you've given a talk](https://academicpages.github.io/talkmap.html) (if you run this [python file](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.py) or [Jupyter notebook](https://github.com/academicpages/academicpages.github.io/blob/master/talkmap.ipynb), which creates the HTML for the map based on the contents of the _talks directory).
+/* Skills */
+.skills-section {
+  margin: 2.2rem 0;
+}
 
-**Markdown generator**
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #999;
+  margin-bottom: 1rem;
+}
 
-The repository includes [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-) that converts a CSV containing structured data about talks or presentations into individual Markdown files that will be properly formatted for the Academic Pages template. The sample CSVs in that directory are the ones I used to create my own personal website at stuartgeiger.com. My usual workflow is that I keep a spreadsheet of my publications and talks, then run the code in these notebooks to generate the Markdown files, then commit and push them to the GitHub repository.
+.skill-group {
+  margin-bottom: 1.1rem;
+}
 
-How to edit your site's GitHub repository
-------
-Many people use a git client to create files on their local computer and then push them to GitHub's servers. If you are not familiar with git, you can directly edit these configuration and Markdown files directly in the github.com interface. Navigate to a file (like [this one](https://github.com/academicpages/academicpages.github.io/blob/master/_talks/2012-03-01-talk-1.md) and click the pencil icon in the top right of the content preview (to the right of the "Raw | Blame | History" buttons). You can delete a file by clicking the trashcan icon to the right of the pencil icon. You can also create new files or upload files by navigating to a directory and clicking the "Create new file" or "Upload files" buttons. 
+.skill-group-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #bbb;
+  margin-bottom: 0.45rem;
+  font-weight: 600;
+}
 
-Example: editing a Markdown file for a talk
-![Editing a Markdown file for a talk](/images/editing-talk.png)
+.skill-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
 
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
+.skill-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 7px;
+  background: #f4f4f4;
+  border: 1px solid #e8e8e8;
+  cursor: default;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.skill-icon:hover {
+  background: #eaeaea;
+  transform: translateY(-2px);
+}
+
+.skill-icon i { font-size: 1.25rem; }
+
+.skill-icon::after {
+  content: attr(data-name);
+  position: absolute;
+  bottom: calc(100% + 7px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1a1a1a;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 0.68rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+  z-index: 10;
+}
+
+.skill-icon::before {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + 3px);
+  left: 50%;
+  transform: translateX(-50%);
+  border: 4px solid transparent;
+  border-top-color: #1a1a1a;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.skill-icon:hover::after,
+.skill-icon:hover::before { opacity: 1; }
+
+/* Featured */
+.featured-section { margin: 2.2rem 0; }
+
+.featured-cards {
+  display: grid;
+  gap: 0.9rem;
+  margin-top: 0.8rem;
+}
+
+.featured-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 9px;
+  padding: 1rem 1.2rem;
+  background: #fff;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.featured-card:hover {
+  box-shadow: 0 4px 14px rgba(0,0,0,0.09);
+  transform: translateY(-2px);
+}
+
+.featured-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-bottom: 0.25rem;
+}
+
+.featured-card-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #111;
+}
+
+.featured-card-date {
+  font-size: 0.72rem;
+  color: #aaa;
+}
+
+.featured-card-role {
+  font-size: 0.78rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.featured-card-desc {
+  font-size: 0.83rem;
+  color: #555;
+  line-height: 1.55;
+}
+
+.featured-see-all {
+  display: inline-block;
+  margin-top: 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #555 !important;
+  text-decoration: none !important;
+}
+
+.featured-see-all:hover { color: #111 !important; }
+</style>
+
+<div class="home-intro">
+  <p>I am a Software Engineer and UC San Diego MSCS student focused on building scalable, performant production systems. I am also an incoming Software Engineering Intern at AWS, with the SageMaker Unified Studio team.</p>
+  <p>As the lead engineer for BYOB Sports, I architected and launched a cross-platform React Native app serving thousands of active users. Owning the platform end-to-end, from the mobile client to backend services, databases, and cloud infrastructure, gave me hands-on experience optimizing performance and scaling reliable, real-world systems.</p>
+
+  <div class="home-btns">
+    <a href="/portfolio/" class="home-btn home-btn-primary">View Projects</a>
+    <a href="/cv/" class="home-btn home-btn-outline">CV</a>
+    <a href="https://github.com/AkshayKamath12" target="_blank" class="home-btn home-btn-outline">GitHub</a>
+    <a href="https://linkedin.com/in/akshaykam" target="_blank" class="home-btn home-btn-outline">LinkedIn</a>
+  </div>
+</div>
+
+<div class="skills-section">
+  <div class="section-label">Tech Stack</div>
+
+  <div class="skill-group">
+    <div class="skill-group-label">Languages</div>
+    <div class="skill-icons">
+      <span class="skill-icon" data-name="Java"><i class="devicon-java-plain colored"></i></span>
+      <span class="skill-icon" data-name="TypeScript"><i class="devicon-typescript-plain colored"></i></span>
+      <span class="skill-icon" data-name="JavaScript"><i class="devicon-javascript-plain colored"></i></span>
+      <span class="skill-icon" data-name="Python"><i class="devicon-python-plain colored"></i></span>
+      <span class="skill-icon" data-name="SQL"><i class="devicon-postgresql-plain colored"></i></span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-label">Backend & Frameworks</div>
+    <div class="skill-icons">
+      <span class="skill-icon" data-name="Spring Boot"><i class="devicon-spring-plain colored"></i></span>
+      <span class="skill-icon" data-name="Node.js"><i class="devicon-nodejs-plain colored"></i></span>
+      <span class="skill-icon" data-name="Express"><i class="devicon-express-original"></i></span>
+      <span class="skill-icon" data-name="Flask"><i class="devicon-flask-original colored"></i></span>
+      <span class="skill-icon" data-name="FastAPI"><i class="devicon-fastapi-plain colored"></i></span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-label">Frontend & Mobile</div>
+    <div class="skill-icons">
+      <span class="skill-icon" data-name="React / React Native"><i class="devicon-react-original colored"></i></span>
+      <span class="skill-icon" data-name="Next.js"><i class="devicon-nextjs-plain colored"></i></span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-label">Databases</div>
+    <div class="skill-icons">
+      <span class="skill-icon" data-name="PostgreSQL"><i class="devicon-postgresql-plain colored"></i></span>
+      <span class="skill-icon" data-name="MySQL"><i class="devicon-mysql-plain colored"></i></span>
+      <span class="skill-icon" data-name="Redis"><i class="devicon-redis-plain colored"></i></span>
+    </div>
+  </div>
+
+  <div class="skill-group">
+    <div class="skill-group-label">Cloud & DevOps</div>
+    <div class="skill-icons">
+      <span class="skill-icon" data-name="AWS"><i class="devicon-amazonwebservices-plain-wordmark colored"></i></span>
+      <span class="skill-icon" data-name="Google Cloud"><i class="devicon-googlecloud-plain colored"></i></span>
+      <span class="skill-icon" data-name="Docker"><i class="devicon-docker-plain colored"></i></span>
+      <span class="skill-icon" data-name="Supabase"><i class="devicon-supabase-plain colored"></i></span>
+      <span class="skill-icon" data-name="Firebase"><i class="devicon-firebase-plain colored"></i></span>
+    </div>
+  </div>
+</div>
+
+<div class="featured-section">
+  <div class="section-label">Experience</div>
+  <div class="featured-cards">
+
+    <div class="featured-card">
+      <div class="featured-card-header">
+        <span class="featured-card-title">Amazon Web Services</span>
+        <span class="featured-card-date">Summer 2026</span>
+      </div>
+      <div class="featured-card-role">Incoming SDE Intern · SageMaker Unified Data Studio · Santa Clara, CA</div>
+    </div>
+
+    <div class="featured-card">
+      <div class="featured-card-header">
+        <span class="featured-card-title">BYOB Sports</span>
+        <span class="featured-card-date">May 2025 – Present</span>
+      </div>
+      <div class="featured-card-role">Software Engineer (Contract) · Remote</div>
+      <div class="featured-card-desc">Owned the full React Native stack for a tennis app serving 2000+ users — from database schema and Postgres triggers to iOS/Android releases. Replaced Elasticsearch with Postgres trigram indexes, built a geo-targeted notification pipeline, and shipped real-time messaging with optimistic updates.</div>
+    </div>
+
+    <div class="featured-card">
+      <div class="featured-card-header">
+        <span class="featured-card-title">Seam</span>
+        <span class="featured-card-date">Jun – Dec 2024</span>
+      </div>
+      <div class="featured-card-role">Software Engineering Intern · San Francisco, CA</div>
+      <div class="featured-card-desc">Built a B2B platform connecting 100+ sellers with enterprise clients using Next.js, Flask, and PostgreSQL. Designed and deployed a LangChain RAG assistant trained on proprietary data.</div>
+    </div>
+
+  </div>
+  <a href="/cv/" class="featured-see-all">View full CV →</a>
+</div>

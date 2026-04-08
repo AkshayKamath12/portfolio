@@ -9,56 +9,46 @@ redirect_from:
 
 {% include base_path %}
 
+You can also download a PDF version: [Akshay Kamath — Resume](/files/Akshay Kamath-Resume.pdf)
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* M.S. in Computer Science and Engineering, UC San Diego, Expected June 2027
+* B.S. in Computer Science, UC Santa Cruz, GPA: 3.94, June 2025
 
-Work experience
+Work Experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* **Software Engineering Intern** — Amazon Web Services, Santa Clara, CA *(Summer 2026)*
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+* **Software Engineer (Contract)** — BYOB Sports, Miami, FL (remote) *(May 2025 – Present)*
+  * Owned the full-stack React Native app (2000+ users) from database schema to iOS/Android release, shipping features across core player discovery, social feed, messaging, and in-app payments
+  * Built a social feed that fires geo-targeted push notifications to players within 25 miles via a Postgres trigger → Supabase Edge Function → Google Cloud pipeline, eliminating manual notification code and coupling
+  * Designed a player discovery feed with a 5-dimension filter system (skill, gender, age, distance, activity) that surfaces active players through denormalized counters and PostGIS spatial indexes
+  * Ripped out Elasticsearch entirely and replaced it with Postgres trigram indexes for name/location search, eliminating $200+/month infra cost, removing a sync layer, and reducing latency from 3+ hops to 1 in-process query
+  * Implemented a four-layer image cache (in-memory → AsyncStorage → Upstash Redis → Supabase Storage API) that makes private image loads feel instant without polling the storage API on every scroll
+  * Built real-time messaging (match chats, DMs, event chats) with optimistic sends, edit/delete, and local persistence across app restarts using Supabase subscriptions and MMKV caching
+  * Achieved 94% test coverage with 47 Jest suites across components, hooks, and utilities to catch regressions
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
+* **Founder and Lead Backend Engineer** — Revive *(January 2025 – May 2025)*
+  * Developed a nutrition app delivering personalized, research-backed health insights for tracked meals
+  * Built a secure Spring Boot backend with 25+ REST APIs using JWT authentication and PostgreSQL
+  * Enhanced scalability with Redis caching and Bucket4j rate limiting
+
+* **Software Engineering Intern** — Seam, San Francisco, CA *(June 2024 – December 2024)*
+  * Engineered a B2B platform with Next.js, Flask, and PostgreSQL connecting 100+ sellers with enterprise clients
+  * Designed and deployed a LangChain RAG AI assistant trained on proprietary data
+
+Projects
+======
+* **RentMatch** — Next.js, Java, Spring Boot, Spring Security, Hibernate, MySQL, JWT, WebSockets, Docker
+  * Platform to connect aspiring renters based on housing preferences
+  * Built 10+ REST APIs in Spring Boot with Hibernate ORM and optimized SQL queries
+  * Secured user sessions with Spring Security, Bcrypt, and JWTs for role-based authentication
+  * Integrated real-time messaging using STOMP over WebSockets
+
 Skills
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+* **Languages:** Java, JavaScript/TypeScript, Python, SQL
+* **Frameworks:** Spring Boot, React Native, React.js, Next.js, Node.js, Express.js, Flask, FastAPI
+* **DevOps & Cloud:** Docker, AWS, Google Cloud, Supabase, Firebase
+* **Databases:** PostgreSQL, MySQL, Redis
